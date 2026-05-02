@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Air Volt — Энергетическая Независимость Бишкека</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+
+    <div class="bg-canvas">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">AIR<span>VOLT</span></div>
+        <div class="nav-links">
+            <a href="#hero">Главная</a>
+            <a href="#problem">Проблема</a>
+            <a href="#tech">Технология</a>
+            <a href="#monitoring">Мониторинг</a>
+            <a href="#economy">Экономика</a>
+            <a href="#team">Команда</a>
+        </div>
+        <a href="#monitoring" class="nav-cta">Live Demo</a>
+    </nav>
+
+    <section id="hero" class="hero-section">
+        <div class="container" data-aos="zoom-out">
+            <div class="badge">Next-Gen Energy Solution</div>
+            <h1 class="main-title">Энергия, которая <br><span class="gradient-text">не гаснет никогда</span></h1>
+            <p class="hero-subtext">Первый в Бишкеке вертикальный ветрогенератор для многоэтажных домов. <br>Ваша личная безопасность в эпоху энергодефицита.</p>
+            <div class="hero-actions">
+                <a href="#monitoring" class="btn-primary">Запустить Demo</a>
+                <a href="#problem" class="btn-secondary">Анализ рынка</a>
+            </div>
+        </div>
+        <div class="scroll-indicator"></div>
+    </section>
+
+    <section id="problem" class="section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="title-lg">Кризис — это реальность</h2>
+                <p>Почему традиционные решения больше не работают в Кыргызстане?</p>
+            </div>
+            
+            <div class="problem-grid">
+                <div class="problem-card" data-aos="fade-right">
+                    <div class="card-num">3.2<span>млрд кВтч</span></div>
+                    <h3>Дефицит энергии</h3>
+                    <p>Кыргызстан сталкивается с рекордной нехваткой мощностей. Веерные отключения — это только начало.</p>
+                </div>
+                
+                <div class="problem-card highlight" data-aos="fade-up">
+                    <div class="card-num">-60%<span>КПД</span></div>
+                    <h3>Смог и зима</h3>
+                    <p>Зимний смог в Бишкеке делает солнечные панели бесполезными в самый холодный сезон.</p>
+                </div>
+
+                <div class="problem-card" data-aos="fade-left">
+                    <div class="card-num">0%<span>Ночью</span></div>
+                    <h3>Пик нагрузки</h3>
+                    <p>Солнце не дает энергию в вечерние часы пик, когда семья дома и свет нужен больше всего.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tech" class="section tech-section">
+        <div class="container">
+            <div class="tech-wrapper">
+                <div class="tech-info" data-aos="fade-right">
+                    <span class="step-label">Как это работает</span>
+                    <h2 class="title-md">Технология VAWT</h2>
+                    <p>Вертикальная ось вращения позволяет ловить даже турбулентные потоки ветра между зданиями.</p>
+                    
+                    <div class="tech-list">
+                        <div class="tech-item">
+                            <i class="fas fa-tools"></i>
+                            <div>
+                                <h4>Монтаж за 1 час</h4>
+                                <p>Установка на балконе или крыше без сложных разрешений.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-wind"></i>
+                            <div>
+                                <h4>Всенаправленность</h4>
+                                <p>Ловит ветер с любой стороны без шума и вибраций.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-battery-full"></i>
+                            <div>
+                                <h4>LiFePO4 Батареи</h4>
+                                <p>Срок службы более 10 лет. Энергия хранится, пока она вам не понадобится.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-visual" data-aos="zoom-in-left">
+                    <div class="turbine-container">
+                        <div class="turbine-glow"></div>
+                        <i class="fas fa-fan turbine-icon"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="monitoring" class="section">
+        <div class="container">
+            <div class="monitor-interface" data-aos="flip-up">
+                <div class="monitor-nav">
+                    <div class="dots"><span></span><span></span><span></span></div>
+                    <div class="system-status"><span class="blink"></span> SYSTEM ACTIVE</div>
+                </div>
+                <div class="monitor-data">
+                    <div class="data-box">
+                        <label>Мощность (Power)</label>
+                        <h2 id="power">0 W</h2>
+                        <div class="progress-bar"><div class="fill" style="width: 75%"></div></div>
+                    </div>
+                    <div class="data-box">
+                        <label>Эффективность ИИ</label>
+                        <h2 id="efficiency">0%</h2>
+                        <div class="progress-bar"><div class="fill" style="width: 92%"></div></div>
+                    </div>
+                    <div class="data-box">
+                        <label>Обороты (RPM)</label>
+                        <h2 id="rpm">0</h2>
+                        <div class="progress-bar"><div class="fill" style="width: 60%"></div></div>
+                    </div>
+                    <div class="data-box">
+                        <label>Статус системы</label>
+                        <h2 id="status" class="active-text">Online</h2>
+                        <p>Bishkek Node #1</p>
+                    </div>
+                </div>
+                <div class="qr-promo">
+                    <div class="qr-text">
+                        <h4>Сканируй для управления</h4>
+                        <p>Доступ к панели со смартфона</p>
+                    </div>
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=http://localhost:3000&color=ffffff&bgcolor=000000" alt="QR">
+                </div>
+            </div>
+            
+        </div>
+        
+    </section>
+
+    <section id="economy" class="section">
+        <div class="container">
+            <div class="economy-grid">
+                <div class="economy-text" data-aos="fade-right">
+                    <h2 class="title-md">Экономика клиента</h2>
+                    <div class="savings-card">
+                        <span class="amount">1 800 <span>сом/мес</span></span>
+                        <p>Ваша прямая экономия на счетах за электроэнергию. Окупаемость системы — всего за 6 месяцев.</p>
+                    </div>
+                </div>
+                <div class="comparison-card" data-aos="fade-left">
+                    <h3>Почему Air Volt лучше?</h3>
+                    <table class="comp-table">
+                        <tr><td>Работа 24/7</td><td><i class="fas fa-check"></i></td></tr>
+                        <tr><td>Работа в смог</td><td><i class="fas fa-check"></i></td></tr>
+                        <tr><td>Тихий режим</td><td><i class="fas fa-check"></i></td></tr>
+                        <tr><td>Цена/качество</td><td><i class="fas fa-check"></i></td></tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="team" class="section">
+        <div class="container">
+            <h2 class="title-md text-center" data-aos="fade-up">Наша Команда</h2>
+            <div class="team-grid">
+                
+                <div class="member-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="member-icon"><i class="fas fa-code"></i></div>
+                    <h4>Сагынаев Алтай</h4>
+                    <p>Product Demo</p>
+                </div>
+                <div class="member-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="member-icon"><i class="fas fa-chart-line"></i></div>
+                    <h4>Осоркулов Бектур</h4>
+                    <p>Research Analysis</p>
+                </div>
+                <div class="member-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="member-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h4>Алдаяров Умар</h4>
+                    <p>Tech Lead</p>
+                </div>
+                <div class="member-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="member-icon"><i class="fas fa-magnifying-glass"></i></div>
+                    <h4>Билалов Нурасыл</h4>
+                    <p>Researcher</p>
+                </div>
+                <div class="member-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="member-icon"><i class="fas fa-user-gear"></i></div>
+                    <h4>Дарика Мукамбетова</h4>
+                    <p>Team Leader</p>
+                </div>  
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo">AIR<span>VOLT</span></div>
+                <p>Bishkek, Kyrgyzstan 2026. <br>airvoltbishkek@gmail.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
