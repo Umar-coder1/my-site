@@ -8,6 +8,50 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;400;600;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <style>
+        /* Адаптация сетки и текста */
+        @media (max-width: 1024px) {
+            .main-title { font-size: 60px; }
+            .tech-wrapper { flex-direction: column; gap: 40px; }
+            .economy-grid { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 768px) {
+            .navbar { padding: 15px 20px; }
+            .nav-links { display: none; } /* Скрываем громоздкое меню на мобилках */
+            
+            .hero-section { height: auto; padding: 120px 0 60px; }
+            .main-title { font-size: 42px; }
+            .hero-subtext { font-size: 1rem; }
+            .hero-actions { display: flex; flex-direction: column; gap: 15px; align-items: center; }
+            .btn-primary, .btn-secondary { margin: 0; width: 100%; max-width: 300px; text-align: center; }
+
+            .section { padding: 60px 0; }
+            .title-lg { font-size: 36px; text-align: center; }
+            .title-md { font-size: 32px; text-align: center; }
+            
+            .problem-grid { grid-template-columns: 1fr; }
+            .tech-visual { order: -1; } /* Турбина выше текста */
+            .turbine-container { width: 300px; height: 300px; margin: 0 auto; }
+            .turbine-icon { font-size: 180px; }
+
+            .monitor-interface { padding: 30px 15px; }
+            .monitor-data { grid-template-columns: 1fr; gap: 20px; }
+            .qr-promo { width: 100%; flex-direction: column; text-align: center; }
+
+            .savings-card { padding: 30px; }
+            .savings-card .amount { font-size: 40px; }
+            
+            .team-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (max-width: 480px) {
+            .main-title { font-size: 32px; }
+            .team-grid { grid-template-columns: 1fr; }
+            .logo { font-size: 20px; }
+        }
+    </style>
 </head>
 <body>
 
@@ -151,9 +195,7 @@
                     <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=http://localhost:3000&color=ffffff&bgcolor=000000" alt="QR">
                 </div>
             </div>
-            
         </div>
-        
     </section>
 
     <section id="economy" class="section">
@@ -183,7 +225,6 @@
         <div class="container">
             <h2 class="title-md text-center" data-aos="fade-up">Наша Команда</h2>
             <div class="team-grid">
-                
                 <div class="member-card" data-aos="fade-up" data-aos-delay="200">
                     <div class="member-icon"><i class="fas fa-code"></i></div>
                     <h4>Сагынаев Алтай</h4>
